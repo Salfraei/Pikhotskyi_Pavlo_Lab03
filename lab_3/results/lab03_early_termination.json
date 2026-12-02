@@ -1,0 +1,8 @@
+{
+  "records": 1000000,
+  "first_id": 82,
+  "eager_first_s": 6.199164,
+  "lazy_first_s": 0.000621,
+  "eager_peak_mb": 267.8867,
+  "lazy_peak_mb": 93.6445
+}

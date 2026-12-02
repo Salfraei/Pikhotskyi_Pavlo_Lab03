@@ -1,0 +1,15 @@
+﻿experiment_id,name,researcher,parameter,result,date
+1,Resonance A,Іваненко Олена,TEMPERATURE,42.50,2026-10-01
+2,Resonance B,Коваль Петро,VOLTAGE,78.30,2026-10-02
+3,Resonance C,Іваненко Олена,TEMPERATURE,62.90,2026-10-03
+4,Resonance D,Мельник Ірина,PRESSURE,91.20,2026-10-04
+6,Resonance F,Коваль Петро,VOLTAGE,85.40,2026-10-06
+7,Resonance G,Бондар Андрій,HUMIDITY,99.90,2026-10-07
+8,Resonance H,Іваненко Олена,TEMPERATURE,53.60,2026-10-08
+9,Resonance I,Мельник Ірина,PRESSURE,70.00,2026-10-09
+10,Resonance J,Іваненко Олена,VOLTAGE,88.10,2026-10-10
+11,Resonance K,Шевченко Марія,HUMIDITY,55.00,2026-10-11
+14,Resonance N,Коваль Петро,TEMPERATURE,45.50,2026-10-14
+15,Resonance O,Іваненко Олена,HUMIDITY,75.25,2026-10-15
+16,Resonance P,Шевченко Марія,VOLTAGE,69.75,2026-10-16
+21,Resonance U,Іваненко Олена,VOLTAGE,64.10,2026-10-21
